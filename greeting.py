@@ -1,3 +1,2 @@
 def greeting():
-    print("Hello Kevin")
-    print("Hello developer!")
+    print("Welcome to the program! How can I assist you today?")
